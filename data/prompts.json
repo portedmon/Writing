@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-11-28T05:32:18.358346+00:00",
-  "totalDays": 28,
+  "lastUpdated": "2026-11-29T04:39:11.418472+00:00",
+  "totalDays": 29,
   "days": [
     {
       "day": 1,
@@ -2366,6 +2366,79 @@
             "like",
             "I think",
             "good"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 29,
+      "date": "2026-11-29",
+      "tasks": [
+        {
+          "id": "day29-task1",
+          "subject": "Sciences",
+          "subCategory": "Environmental Chemistry",
+          "commandTerm": "Evaluate",
+          "commandTermDefinition": "Make an appraisal by weighing up the strengths and limitations.",
+          "targetWordCount": "120-150 words",
+          "title": "Bioaccumulation and Toxicity Assessment of Heavy Metal Remediation Strategies",
+          "prompt": "Evaluate the efficacy and environmental viability of Phyto-extraction versus Chemical Precipitation for cadmium-contaminated soil based on the provided experimental observations and trial data.",
+          "stimulus": {
+            "type": "experiment_log",
+            "title": "Experimental Trial Log: Cadmium Remediation (Batch #402-C)",
+            "content": "Trial 4A (Phyto-extraction using Brassica juncea) demonstrated a 68% reduction in bioavailable Cd over 90 days without soil microflora disruption, though plant biomass disposal required hazardous waste protocol. Trial 4B (Chemical Precipitation via lime addition) induced an immediate 94% precipitation of Cd within 48 hours, but elevated soil pH from 6.2 to 10.8, effectively sterilizing indigenous nitrogen-fixing bacteria.",
+            "keyPoints": [
+              "Phyto-extraction achieves steady reduction (68%) maintaining soil ecological integrity but creates hazardous secondary biomass.",
+              "Chemical Precipitation provides rapid remediation (94% in 48h) but severely alters soil pH (10.8) causing ecological collapse of microflora."
+            ],
+            "notes": "Regulatory threshold for agricultural soil re-use requires Cd levels below 0.5 mg/kg without inducing ecological soil infertility."
+          },
+          "requiredVocab": [
+            "While the evidence indicates that...",
+            "This limitation is compounded by...",
+            "Notwithstanding these constraints, it is evident that..."
+          ],
+          "structureRule": "Construct a 3-part evaluation: 1. Appraise the immediate biochemical efficacy of both methods using trial metrics. 2. Analyze the long-term ecological limitations and secondary hazards. 3. Formulate a comparative conclusion determining optimal contextual application.",
+          "bannedWords": [
+            "I think",
+            "In my opinion",
+            "because",
+            "bad",
+            "good",
+            "so"
+          ]
+        },
+        {
+          "id": "day29-task2",
+          "subject": "Personal Project",
+          "subCategory": "Inclusive Ergonomics & Design",
+          "commandTerm": "Explain",
+          "commandTermDefinition": "Give a detailed account including reasons or causes.",
+          "targetWordCount": "120-150 words",
+          "title": "Ergonomic Adaptation Criteria for Low-Cost Assistive Mobility Devices",
+          "prompt": "Explain how specific ergonomic constraints and user feedback metrics informed the design iteration of the prototype assistive grip device for elderly users with rheumatoid arthritis.",
+          "stimulus": {
+            "type": "design_brief",
+            "title": "Design Brief & User Feedback Matrix: Assistive Grip Handle (Iteration 3)",
+            "content": "Target Persona: Users aged 65+ with severe rheumatoid arthritis experiencing limited palmar pinch strength (<15 N). Initial user testing of Iteration 2 (rigid ABS plastic, 25mm cylinder diameter) reported acute joint stress (VAS Pain Score: 7.2/10) and slippage during wet conditions.",
+            "keyPoints": [
+              "User pinch strength limitation requires load distribution across the entire palmar surface rather than targeted fingertips.",
+              "Material transition from rigid ABS plastic to textured thermoplastic elastomer (TPE) reduced peak surface pressure by 42%.",
+              "Increasing handle diameter from 25mm to 42mm aligned with natural anatomical resting posture, lowering VAS pain scores to 1.8/10."
+            ],
+            "notes": "Personal Project Criterion B (Designing/Planning) requires justifying design decisions using documented testing feedback and physiological constraints."
+          },
+          "requiredVocab": [
+            "This modification stems from...",
+            "Primary factors driving this outcome include...",
+            "Consequently, the alignment between..."
+          ],
+          "structureRule": "Construct a 3-step explanatory chain: 1. Identify the baseline physical constraints and failure points of Iteration 2. 2. Explain the physiological reasons why material and dimensional changes were implemented. 3. Connect these iterations directly to the observed quantitative improvements in user metrics.",
+          "bannedWords": [
+            "and then",
+            "so",
+            "because",
+            "like"
           ]
         }
       ]
