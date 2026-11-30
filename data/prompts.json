@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-11-29T04:39:11.418472+00:00",
-  "totalDays": 29,
+  "lastUpdated": "2026-11-30T05:09:56.951355+00:00",
+  "totalDays": 30,
   "days": [
     {
       "day": 1,
@@ -2434,6 +2434,80 @@
             "Consequently, the alignment between..."
           ],
           "structureRule": "Construct a 3-step explanatory chain: 1. Identify the baseline physical constraints and failure points of Iteration 2. 2. Explain the physiological reasons why material and dimensional changes were implemented. 3. Connect these iterations directly to the observed quantitative improvements in user metrics.",
+          "bannedWords": [
+            "and then",
+            "so",
+            "because",
+            "like"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 30,
+      "date": "2026-11-30",
+      "tasks": [
+        {
+          "id": "day30-task1",
+          "subject": "Design",
+          "subCategory": "Ergonomic & Inclusive Product Design",
+          "commandTerm": "Discuss",
+          "commandTermDefinition": "Offer a considered and balanced review that includes a range of arguments, factors or hypotheses.",
+          "targetWordCount": "120-150 words",
+          "title": "Evaluating Ergonomic Trade-offs in Adaptive Assistive Utensils",
+          "prompt": "Discuss the trade-offs between active stabilization mass, tactile grip friction, and overall user autonomy when engineering adaptive dining utensils for individuals with intention tremors.",
+          "stimulus": {
+            "type": "design_brief",
+            "title": "Design Brief: Project Mobility-Eats (Assistive Cutlery Specifications)",
+            "content": "The project objective is to engineer a self-stabilizing utensil assembly tailored for individuals experiencing high-amplitude intention tremors (3-6 Hz). The solution must balance active motor counter-weights against passive ergonomic silicone sleeves without exceeding weight thresholds that induce physiological motor fatigue.",
+            "keyPoints": [
+              "Target Mass Limit: Total mass must not exceed 180 grams to prevent forearm muscle strain over a 20-minute dining period.",
+              "Grip Surface: Textured medical-grade silicone sleeve providing a minimum static coefficient of friction of 0.85.",
+              "Counterbalance Mechanism: Active micro-gimbal cancels up to 70% of horizontal oscillation but adds 65 grams of internal payload weight."
+            ],
+            "notes": "ISO 9999 compliance requires non-stigmatizing aesthetics and complete liquid immersibility (IP67 rating) for sanitary maintenance."
+          },
+          "requiredVocab": [
+            "It is crucial to recognize that...",
+            "This is underpinned by the fact that...",
+            "Consequently, it becomes clear that..."
+          ],
+          "structureRule": "Construct a balanced 3-part evaluation: Identify opposing ergonomic trade-offs -> integrate stimulus metrics -> deduce optimal design synthesis.",
+          "bannedWords": [
+            "I think",
+            "In my opinion",
+            "because",
+            "bad",
+            "good",
+            "so"
+          ]
+        },
+        {
+          "id": "day30-task2",
+          "subject": "Sciences",
+          "subCategory": "Environmental Chemistry & Reaction Kinetics",
+          "commandTerm": "Formulate",
+          "commandTermDefinition": "Express the relevant concept or argument systematically in a clear, precise manner.",
+          "targetWordCount": "120-150 words",
+          "title": "Formulating a Testable Hypothesis on Photocatalytic Degradation",
+          "prompt": "Formulate a precise, testable scientific hypothesis and methodological rationale regarding the effect of titanium dioxide (TiO2) nanoparticle surface area on the photocatalytic degradation rate of aqueous microplastics.",
+          "stimulus": {
+            "type": "experiment_log",
+            "title": "Preliminary Anomaly Log: UV-Photocatalytic Reactor Trial",
+            "content": "Initial laboratory trials documented non-linear breakdown rates of polyethylene terephthalate (PET) micro-debris under UV-A irradiation (365 nm). Decreasing catalyst particle diameter from 50 nm to 15 nm yielded a 3.4-fold acceleration in hydroxyl radical production; however, particle agglomeration occurred at concentrations exceeding 1.5 g/L.",
+            "keyPoints": [
+              "Trial A (50 nm TiO2): Degradation rate constant k = 0.012 min⁻¹ at 1.0 g/L catalyst concentration.",
+              "Trial B (15 nm TiO2): Degradation rate constant k = 0.041 min⁻¹ at 1.0 g/L catalyst concentration.",
+              "Anomaly Observation: At 2.0 g/L (15 nm), rate constant dropped to k = 0.022 min⁻¹ due to suspension opacity and particle clustering."
+            ],
+            "notes": "System temperature maintained at 25°C ± 0.5°C; solution pH buffered strictly at 7.0."
+          },
+          "requiredVocab": [
+            "This phenomenon is governed by...",
+            "It can be systematically posited that...",
+            "Furthermore, empirical observations demonstrate that..."
+          ],
+          "structureRule": "Construct a 3-step scientific formulation: State formal If-Then-Because hypothesis -> synthesize quantitative empirical anomalies from the log -> define operational controlled variables.",
           "bannedWords": [
             "and then",
             "so",
