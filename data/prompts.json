@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-11-30T05:09:56.951355+00:00",
-  "totalDays": 30,
+  "lastUpdated": "2026-12-01T13:05:04.287704+00:00",
+  "totalDays": 31,
   "days": [
     {
       "day": 1,
@@ -2508,6 +2508,81 @@
             "Furthermore, empirical observations demonstrate that..."
           ],
           "structureRule": "Construct a 3-step scientific formulation: State formal If-Then-Because hypothesis -> synthesize quantitative empirical anomalies from the log -> define operational controlled variables.",
+          "bannedWords": [
+            "and then",
+            "so",
+            "because",
+            "like"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 31,
+      "date": "2026-12-01",
+      "tasks": [
+        {
+          "id": "day31-task1",
+          "subject": "Humanities",
+          "subCategory": "Historical Geography & Industrialization",
+          "commandTerm": "Describe",
+          "commandTermDefinition": "Give a detailed account or picture of a situation, event, pattern or process.",
+          "targetWordCount": "120-150 words",
+          "title": "Spatial Segregation and Sanitation Deficits in 19th-Century Industrial Cities",
+          "prompt": "Describe the structural patterns of spatial segregation and public health hazards in industrial Manchester using the provided 1845 parliamentary report excerpt.",
+          "stimulus": {
+            "type": "primary_source",
+            "title": "Extract from Dr. James Phillips Kay, 'The Moral and Physical Condition of the Working Classes' (1845 Parliamentary Archives)",
+            "content": "The township of Manchester is divided into fourteen distinct districts, wherein working-class streets remain unpaved, unsewered, and littered with organic refuse. Housing density forces up to twelve individuals into unventilated cellars beneath manufacturing facilities, where stagnant groundwater continually collects.",
+            "keyPoints": [
+              "Cellar habitations situated below water table level",
+              "Absence of subterranean municipal drainage in working-class sectors",
+              "Direct proximity of residential dwellings to industrial runoff channels"
+            ],
+            "notes": "Report submitted prior to the Public Health Act of 1848; documents conditions during rapid, unregulated industrial expansion."
+          },
+          "requiredVocab": [
+            "Spatial segregation",
+            "It is crucial to recognize that",
+            "Underpinned by the reality that"
+          ],
+          "structureRule": "Construct a 3-step descriptive account: Identify spatial features -> detail empirical observations from the excerpt -> characterize systemic urban impacts without speculative commentary.",
+          "bannedWords": [
+            "I think",
+            "In my opinion",
+            "because",
+            "bad",
+            "good",
+            "so"
+          ]
+        },
+        {
+          "id": "day31-task2",
+          "subject": "Sciences",
+          "subCategory": "Environmental Chemistry & Aquatic Ecology",
+          "commandTerm": "Outline",
+          "commandTermDefinition": "Give a brief summary of the essential features or general principles.",
+          "targetWordCount": "120-150 words",
+          "title": "Dissolved Oxygen Depletion in Thermal Eutrophication Trials",
+          "prompt": "Outline the key procedural deviations and resultant biological trends observed in the aquatic microcosm experiment log.",
+          "stimulus": {
+            "type": "experiment_log",
+            "title": "Aquatic Microcosm Eutrophication Protocol & Anomaly Observations Log (Trial 3)",
+            "content": "Trial 3 exhibited an unprogrammed thermal increase from 18°C to 28°C over a 120-minute interval due to thermostat relay failure. Concurrently, dissolved oxygen (DO) concentrations declined sharply, accompanied by a fourfold increase in Biological Oxygen Demand (BOD) within the sealed aquatic system.",
+            "keyPoints": [
+              "Baseline DO concentration: 8.5 mg/L at 18°C",
+              "Post-anomaly DO concentration: 3.1 mg/L at 28°C",
+              "Biological Oxygen Demand (BOD) shift: 1.2 mg/L to 5.4 mg/L",
+              "Accelerated bacterial respiration noted during thermal spike"
+            ],
+            "notes": "Gas solubility in aqueous solutions correlates inversely with temperature; metabolic rates double approximately every 10°C increase."
+          },
+          "requiredVocab": [
+            "Inverse correlation",
+            "This is manifested through",
+            "Primary biological mechanism"
+          ],
+          "structureRule": "Construct an analytical summary: State baseline experimental parameters -> outline the anomalous thermal perturbation -> summarize the downstream ecological metrics using quantitative data.",
           "bannedWords": [
             "and then",
             "so",
