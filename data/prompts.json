@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-01T13:05:04.287704+00:00",
-  "totalDays": 31,
+  "lastUpdated": "2026-12-02T19:14:06.407663+00:00",
+  "totalDays": 32,
   "days": [
     {
       "day": 1,
@@ -2583,6 +2583,80 @@
             "Primary biological mechanism"
           ],
           "structureRule": "Construct an analytical summary: State baseline experimental parameters -> outline the anomalous thermal perturbation -> summarize the downstream ecological metrics using quantitative data.",
+          "bannedWords": [
+            "and then",
+            "so",
+            "because",
+            "like"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 32,
+      "date": "2026-12-02",
+      "tasks": [
+        {
+          "id": "day32-task1",
+          "subject": "Sciences",
+          "subCategory": "Environmental Chemistry",
+          "commandTerm": "To what extent",
+          "commandTermDefinition": "Consider the efficacy or validity of an argument or hypothesis; identify nuances and counter-perspectives.",
+          "targetWordCount": "120-150 words",
+          "title": "Efficacy of Riparian Buffer Zones in Agricultural Runoff Mitigation",
+          "prompt": "To what extent does the implementation of 15-meter vegetative riparian buffers effectively mitigate nitrate leaching into aquatic ecosystems while preserving microbial soil dynamics?",
+          "stimulus": {
+            "type": "experiment_log",
+            "title": "Experimental Log #409: Nitrate Leaching & Bacterial Bio-Diversity",
+            "content": "Field trial logs recorded across 12 weeks post-fertilizer application. Station A (Unbuffered control): Nitrate concentration = 45 mg/L, Bacterial Diversity Index (Shannon H') = 1.2. Station B (15m Vegetative Buffer): Nitrate concentration = 12 mg/L, Shannon H' = 3.4. Station C (30m Vegetative Buffer): Nitrate concentration = 11.5 mg/L, Shannon H' = 2.1 due to severe soil waterlogging.",
+            "keyPoints": [
+              "15m buffer reduces nitrate leaching by 73.3% relative to the unbuffered control site.",
+              "Extending buffer width to 30m yields diminishing returns on nitrate reduction (less than 4% additional drop).",
+              "Anaerobic soil stagnation in 30m zones correlates with a 38.2% decline in aerobic bacterial diversity."
+            ],
+            "notes": "World Health Organization maximum safe nitrate limit in drinking water is 10 mg/L."
+          },
+          "requiredVocab": [
+            "While the empirical data indicates...",
+            "This discrepancy suggests that...",
+            "Consequently, the extent of mitigation is limited by..."
+          ],
+          "structureRule": "State nuanced thesis assessing buffer efficacy -> synthesize quantitative data from log stations -> evaluate counter-perspectives regarding soil stagnation -> conclude with a definitive judgment based on regulatory thresholds.",
+          "bannedWords": [
+            "I think",
+            "In my opinion",
+            "because",
+            "bad",
+            "good",
+            "so"
+          ]
+        },
+        {
+          "id": "day32-task2",
+          "subject": "Design",
+          "subCategory": "Ergonomic Product Design",
+          "commandTerm": "Analyze",
+          "commandTermDefinition": "Break down in order to bring out the essential elements or structure. (To identify parts and relationships, interpret patterns, and reach conclusions).",
+          "targetWordCount": "120-150 words",
+          "title": "Ergonomic Trade-off Analysis for Pediatric Upper-Limb Prosthetics",
+          "prompt": "Analyze the structural and functional relationships between prosthetic mass, grip actuation force, and thermal regulation within the provided pediatric adaptive design brief.",
+          "stimulus": {
+            "type": "design_brief",
+            "title": "Design Specifications Brief: Project Aegis-P (Pediatric Prosthetic)",
+            "content": "Project Aegis-P targets pediatric users aged 6–10 with unilateral upper-limb reduction. The design must accommodate daily school activities while preventing muscular fatigue and localized tissue inflammation under continuous operation.",
+            "keyPoints": [
+              "Total unit mass must not exceed 320g to prevent shoulder axis asymmetry during extended 6-hour wear.",
+              "Actuation motor requires 14.5 N of grip force to manipulate classroom objects, raising surface heat to 41.5°C after 15 minutes.",
+              "Integrating a passive ventilation lattice reduces structural housing rigidity by 28% under peak torsional load."
+            ],
+            "notes": "Pediatric user fatigue threshold occurs when continuous load exceeds 5% of total upper-body segment mass."
+          },
+          "requiredVocab": [
+            "A critical examination reveals...",
+            "This correlation highlights...",
+            "Consequently, the interplay between..."
+          ],
+          "structureRule": "Deconstruct specifications into core components (mass, thermal, structural) -> detail functional trade-offs between actuation force and heat dissipation -> synthesize how these structural constraints dictate overall user usability.",
           "bannedWords": [
             "and then",
             "so",
