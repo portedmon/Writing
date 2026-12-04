@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-02T19:14:06.407663+00:00",
-  "totalDays": 32,
+  "lastUpdated": "2026-12-04T12:04:12.842939+00:00",
+  "totalDays": 33,
   "days": [
     {
       "day": 1,
@@ -2657,6 +2657,80 @@
             "Consequently, the interplay between..."
           ],
           "structureRule": "Deconstruct specifications into core components (mass, thermal, structural) -> detail functional trade-offs between actuation force and heat dissipation -> synthesize how these structural constraints dictate overall user usability.",
+          "bannedWords": [
+            "and then",
+            "so",
+            "because",
+            "like"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 33,
+      "date": "2026-12-04",
+      "tasks": [
+        {
+          "id": "day33-task1",
+          "subject": "Design",
+          "subCategory": "Ergonomic Product Design",
+          "commandTerm": "Justify",
+          "commandTermDefinition": "Give valid reasons or evidence to support an answer or conclusion.",
+          "targetWordCount": "120-150 words",
+          "title": "Material Selection for Inclusive Middle School Workstations",
+          "prompt": "Justify the selection of recycled high-density polypropylene (rHDPE) over molded beech plywood for an adjustable middle school workstation, referencing ergonomic constraints, durability specifications, and life-cycle maintenance.",
+          "stimulus": {
+            "type": "design_brief",
+            "title": "Client Specifications: Inclusive Secondary School Furniture Project (Spec-2026-B)",
+            "content": "The design solution must accommodate 5th to 95th percentile adolescent physical dimensions (height range: 138 cm to 182 cm) across intensive daily classroom rotations. Material selection must withstand high mechanical stress, frequent sanitization with chemical disinfectants, and achieve a ten-year functional lifespan with minimal maintenance.",
+            "keyPoints": [
+              "rHDPE tensile strength: 32 MPa; non-porous structure exhibits complete resistance to chemical solvents and fluid absorption.",
+              "Beech plywood flexural strength: 85 MPa; vulnerable to moisture absorption, edge delamination, and surface degradation under daily sanitization.",
+              "Anthropometric adjustment requires snap-fit structural joinery molded directly into the seat shell."
+            ],
+            "notes": "Maintenance logs indicate wood-based classroom seating suffers a 22% annual replacement rate due to edge delamination, whereas synthetic polymers exhibit under 2% annual failure."
+          },
+          "requiredVocab": [
+            "This selection is underpinned by...",
+            "It is imperative to prioritize...",
+            "Consequently, the material architecture guarantees..."
+          ],
+          "structureRule": "Execute a 3-stage validation sequence: Declare material selection -> correlate physical properties with user constraints -> demonstrate long-term structural viability without using first-person phrasing.",
+          "bannedWords": [
+            "I think",
+            "In my opinion",
+            "because",
+            "bad",
+            "good",
+            "so"
+          ]
+        },
+        {
+          "id": "day33-task2",
+          "subject": "Humanities",
+          "subCategory": "Economic History",
+          "commandTerm": "Evaluate",
+          "commandTermDefinition": "Make an appraisal by weighing up the strengths and limitations.",
+          "targetWordCount": "120-150 words",
+          "title": "Efficacy of the Parliamentary Mines Act of 1842",
+          "prompt": "Evaluate the effectiveness of the Parliamentary Mines Act of 1842 in mitigating industrial labor exploitation in Victorian Britain, balancing statutory protections against enforcement mechanisms.",
+          "stimulus": {
+            "type": "primary_source",
+            "title": "Excerpt from the Children's Employment Commission (Mines) First Report (1842)",
+            "content": "'Subterranean employment systematically destroys the physical integrity of juvenile workers, who endure 14-hour shifts dragging coal carts in complete darkness. The 1842 Act prohibits all females and boys under ten from underground labor, appointing inspectors to enforce compliance across mining districts.'",
+            "keyPoints": [
+              "Statutory innovation: Complete legal ban on underground labor for females and males under ten years of age.",
+              "Administrative restriction: Initial appointment of only one inspector general (Hugh Seymour Tremenheere) for the entire United Kingdom.",
+              "Inspection protocol: Statutory authority permitted inspection of surface conditions but initially lacked powers to enter subterranean mine shafts directly."
+            ],
+            "notes": "Economic records show coal output rose 18% between 1842 and 1850; illicit child employment persisted in remote pitheads due to predictable inspection schedules."
+          },
+          "requiredVocab": [
+            "While the primary strength resides in...",
+            "Conversely, a critical limitation stems from...",
+            "Ultimately, the policy's efficacy remains..."
+          ],
+          "structureRule": "Construct a balanced appraisal: Identify statutory progress (strengths) -> analyze structural enforcement deficits (limitations) -> synthesize net impact on labor conditions.",
           "bannedWords": [
             "and then",
             "so",
