@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-04T12:04:12.842939+00:00",
-  "totalDays": 33,
+  "lastUpdated": "2026-12-05T05:14:23.536684+00:00",
+  "totalDays": 34,
   "days": [
     {
       "day": 1,
@@ -2731,6 +2731,80 @@
             "Ultimately, the policy's efficacy remains..."
           ],
           "structureRule": "Construct a balanced appraisal: Identify statutory progress (strengths) -> analyze structural enforcement deficits (limitations) -> synthesize net impact on labor conditions.",
+          "bannedWords": [
+            "and then",
+            "so",
+            "because",
+            "like"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 34,
+      "date": "2026-12-05",
+      "tasks": [
+        {
+          "id": "day34-task1",
+          "subject": "Humanities",
+          "subCategory": "Archival History & Foreign Policy Analysis",
+          "commandTerm": "Explain",
+          "commandTermDefinition": "Give a detailed account including reasons or causes.",
+          "targetWordCount": "120-150 words",
+          "title": "Explaining the Strategic Drivers of the Marshall Plan (1947)",
+          "prompt": "Explain the underlying geopolitical and economic motivations behind the implementation of the Marshall Plan, synthesizing the provided archival primary source excerpt.",
+          "stimulus": {
+            "type": "primary_source",
+            "title": "Address by Secretary of State George C. Marshall at Harvard University (June 5, 1947)",
+            "content": "The truth of the matter is that Europe's requirements for the next three or four years of foreign food and other essential products—principally from America—are so much greater than her present ability to pay that she must have substantial additional help or face economic, social, and political deterioration of a very grave character. The remedy lies in breaking the vicious circle and restoring the confidence of the European people in the economic future of their own countries and of Europe as a whole.",
+            "keyPoints": [
+              "Post-war European economic collapse threatened political stability and heightened vulnerability to Soviet sphere expansion.",
+              "Substantial capital infusion from the United States was framed as essential for systemic European economic reconstruction.",
+              "Restoration of European purchasing power directly secured long-term export markets for American manufacturing."
+            ],
+            "notes": "Delivered during the early Cold War transition; economic assistance functioned as an instrument of diplomatic containment."
+          },
+          "requiredVocab": [
+            "It is crucial to recognize that...",
+            "This is underpinned by the fact that...",
+            "Consequently, it becomes clear that..."
+          ],
+          "structureRule": "Construct a 3-step causal logic chain: State the central geopolitical driver -> integrate qualitative evidence from Marshall's address -> deduce the broader structural consequence for post-war international relations.",
+          "bannedWords": [
+            "I think",
+            "In my opinion",
+            "because",
+            "bad",
+            "good",
+            "so"
+          ]
+        },
+        {
+          "id": "day34-task2",
+          "subject": "Personal Project",
+          "subCategory": "Design Brief & User Ergonomics Evaluation",
+          "commandTerm": "Discuss",
+          "commandTermDefinition": "Offer a considered and balanced review that includes a range of arguments, factors or hypotheses.",
+          "targetWordCount": "120-150 words",
+          "title": "Discussing Trade-Offs in Inclusive Ergonomic Workstation Design",
+          "prompt": "Discuss the trade-offs between structural durability and sensory accessibility when designing adaptable study furniture for neurodivergent learners, synthesizing the provided design brief constraints.",
+          "stimulus": {
+            "type": "design_brief",
+            "title": "Design Brief: Modular Sensory-Friendly Ergonomic Desk System",
+            "content": "The client specification requires an adaptable workstation unit to support secondary students with tactile sensitivities and ADHD in high-use institutional libraries. The design must accommodate variable postural movement while maintaining structural integrity over sustained daily use.",
+            "keyPoints": [
+              "Requirement A: High-density acoustic felt paneling reduces auditory distractions but exhibits low resistance to liquid stains and mechanical wear.",
+              "Requirement B: Continuous pneumatic height-adjustability enhances kinetic regulation but increases unit cost by 40% and adds potential mechanical failure points.",
+              "Requirement C: Heavy steel frame construction ensures an 8-year lifespan but restricts flexibility in rapid classroom reconfiguration."
+            ],
+            "notes": "Project budget ceiling is fixed at $250 per unit; target environment involves un-monitored, multi-user wear."
+          },
+          "requiredVocab": [
+            "On one hand, evidence suggests that...",
+            "Conversely, an examination of... reveals...",
+            "Ultimately, a balanced synthesis indicates that..."
+          ],
+          "structureRule": "Construct a balanced evaluation framework: Present arguments prioritizing structural durability -> contrast with user-centered sensory requirements -> synthesize a reasoned compromise anchored in the design brief constraints.",
           "bannedWords": [
             "and then",
             "so",
