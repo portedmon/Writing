@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-05T05:14:23.536684+00:00",
-  "totalDays": 34,
+  "lastUpdated": "2026-12-06T04:52:55.626067+00:00",
+  "totalDays": 35,
   "days": [
     {
       "day": 1,
@@ -2805,6 +2805,80 @@
             "Ultimately, a balanced synthesis indicates that..."
           ],
           "structureRule": "Construct a balanced evaluation framework: Present arguments prioritizing structural durability -> contrast with user-centered sensory requirements -> synthesize a reasoned compromise anchored in the design brief constraints.",
+          "bannedWords": [
+            "and then",
+            "so",
+            "because",
+            "like"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 35,
+      "date": "2026-12-06",
+      "tasks": [
+        {
+          "id": "day35-task1",
+          "subject": "Sciences",
+          "subCategory": "Bio-Geochemical Kinetics",
+          "commandTerm": "Formulate",
+          "commandTermDefinition": "Express the relevant concept or argument systematically in a clear, precise manner.",
+          "targetWordCount": "120-150 words",
+          "title": "Hypothesis Formulation for Hypoxic Anomaly in Aquatic Mesocosms",
+          "prompt": "Formulate a testable scientific hypothesis and experimental modification to account for the sudden hypoxic drop in dissolved oxygen during late-stage algal proliferation, utilizing the provided laboratory log.",
+          "stimulus": {
+            "type": "experiment_log",
+            "title": "Experimental Log: Eutrophication Dynamics under Variable Nitrate Loading",
+            "content": "During a 14-day aquatic mesocosm trial measuring dissolved oxygen (DO) under elevated nitrate concentrations (50 mg/L), DO initially spiked to 11.4 mg/L on Day 4 due to photosynthetic activity. However, by Day 10, DO plummeted to 1.2 mg/L despite constant artificial irradiance (16 hours/day).",
+            "keyPoints": [
+              "Day 1-4: Microalgal biomass increased by 310%; DO reached peak saturation (11.4 mg/L).",
+              "Day 5-9: Water turbidity surpassed 85 NTU; solar PAR penetration dropped below 5 cm depth.",
+              "Day 10-14: Saprotrophic bacterial cell counts quadrupled; DO plummeted below survival threshold (1.2 mg/L)."
+            ],
+            "notes": "Water temperature remained constant at 22°C; inorganic phosphate levels were maintained at 5 mg/L."
+          },
+          "requiredVocab": [
+            "This phenomenon is underpinned by the fact that...",
+            "Consequently, it becomes clear that...",
+            "It is crucial to recognize that..."
+          ],
+          "structureRule": "Construct a 3-step formulation framework: 1) Formulate a precise, testable hypothesis linking light attenuation to bacterial aerobic respiration, 2) Synthesize the experimental anomalies as mechanistic evidence, 3) Deduce a specific experimental control modification to isolate biological oxygen demand.",
+          "bannedWords": [
+            "I think",
+            "In my opinion",
+            "because",
+            "bad",
+            "good",
+            "so"
+          ]
+        },
+        {
+          "id": "day35-task2",
+          "subject": "Personal Project",
+          "subCategory": "Ergonomic Product Design",
+          "commandTerm": "Describe",
+          "commandTermDefinition": "Give a detailed account or picture of a situation, event, pattern or process.",
+          "targetWordCount": "120-150 words",
+          "title": "Descriptive Analysis of Assistive Tactile Interface Constraints",
+          "prompt": "Describe the user persona requirements and structural design specifications necessary to mitigate micro-motion joint strain in tactile input devices for motor-impaired users.",
+          "stimulus": {
+            "type": "design_brief",
+            "title": "Design Brief: Adaptive Input Hardware for Hand Osteoarthritis",
+            "content": "The project requires an adaptive physical input interface for elderly individuals suffering from distal interphalangeal joint stiffness. The device must replace fine-motor micro-switches with low-resistance macro-actuation mechanisms.",
+            "keyPoints": [
+              "Target User Profile: Age 68-82; maximum peak actuation force threshold = 1.8 N; restricted spatial dexterity.",
+              "Ergonomic Constraint: Enclosure grip diameter must measure strictly between 45 mm and 52 mm to prevent hyper-extension.",
+              "Material Specification: Surface requires elastomeric polymer coating with a Shore A hardness rating of 40-50."
+            ],
+            "notes": "Compliance standard ISO 9241-410 (Ergonomics of human-system interaction) governs physical actuation limits."
+          },
+          "requiredVocab": [
+            "This detailed account illustrates...",
+            "In accordance with established specifications...",
+            "The primary mechanism of action involves..."
+          ],
+          "structureRule": "Construct a 3-stage descriptive framework: 1) Detail the specific physiological constraints of the targeted user group, 2) Describe how explicit material and geometric parameters mitigate joint strain, 3) Trace the sequence of mechanical force transfer during device actuation.",
           "bannedWords": [
             "and then",
             "so",
