@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-06T04:52:55.626067+00:00",
-  "totalDays": 35,
+  "lastUpdated": "2026-12-07T05:13:59.647828+00:00",
+  "totalDays": 36,
   "days": [
     {
       "day": 1,
@@ -2879,6 +2879,111 @@
             "The primary mechanism of action involves..."
           ],
           "structureRule": "Construct a 3-stage descriptive framework: 1) Detail the specific physiological constraints of the targeted user group, 2) Describe how explicit material and geometric parameters mitigate joint strain, 3) Trace the sequence of mechanical force transfer during device actuation.",
+          "bannedWords": [
+            "and then",
+            "so",
+            "because",
+            "like"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 36,
+      "date": "2026-12-07",
+      "tasks": [
+        {
+          "id": "day36-task1",
+          "subject": "Design",
+          "subCategory": "Ergonomic Product Design",
+          "commandTerm": "Outline",
+          "commandTermDefinition": "Give a brief summary of the essential features or general principles.",
+          "targetWordCount": "120-150 words",
+          "title": "Outline of User-Centered Ergonomic Specifications for Assistive Cutlery",
+          "prompt": "Outline the key design specifications and ergonomic principles required for an adaptive utensil system intended for users with compromised hand mobility, utilizing the provided user persona metrics and physical constraints.",
+          "stimulus": {
+            "type": "design_brief",
+            "title": "Design Brief: Ergonomic Adaptive Utensils for Rheumatoid Arthritis Patients",
+            "content": "Project Aegis aims to develop lightweight, high-friction eating utensils for elderly users presenting severe metacarpophalangeal joint deviation and limited grip force (<15 N).",
+            "keyPoints": [
+              "Maximum allowable mass per implement: 45 grams to minimize flexor fatigue during prolonged use.",
+              "Handle diameter requirement: 38–42 mm contoured profile with textured thermoplastic elastomer (TPE) overmolding.",
+              "Angle of offset: 30-degree distal head tilt to eliminate the need for radial wrist pronation during ingestion."
+            ],
+            "notes": "Compliance with ISO 9999 standards for physical assistive devices is mandatory; materials must withstand thermal sanitation cycles at 85°C."
+          },
+          "requiredVocab": [
+            "It is crucial to recognize that...",
+            "This is underpinned by the fact that...",
+            "Consequently, it becomes clear that..."
+          ],
+          "structureRule": "Construct a 3-step synthesis: 1. State essential design parameters based on physical user constraints; 2. Link geometric specifications (diameter/angle) directly to ergonomic functionality; 3. Summarize material requirements adhering to industrial sanitation standards.",
+          "bannedWords": [
+            "I think",
+            "In my opinion",
+            "because",
+            "bad",
+            "good",
+            "so"
+          ]
+        },
+        {
+          "id": "day36-task2",
+          "subject": "Sciences",
+          "subCategory": "Enzyme Kinetics & Thermal Denaturation",
+          "commandTerm": "To what extent",
+          "commandTermDefinition": "Consider the efficacy or validity of an argument or hypothesis; identify nuances and counter-perspectives.",
+          "targetWordCount": "120-150 words",
+          "title": "Evaluating Thermal Energy Optimization in Catalytic Velocity",
+          "prompt": "To what extent does elevated thermal energy optimize the catalytic reaction velocity of liver catalase during hydrogen peroxide decomposition?",
+          "stimulus": {
+            "type": "experiment_log",
+            "title": "Experimental Log: Catalase Activity Under Thermal Regimes",
+            "content": "Assays measured initial oxygen gas evolution (mL/s) over 120-second trials using standardized 5% catalase extracts across controlled temperature increments from 20°C to 60°C.",
+            "headers": [
+              "Temperature (°C)",
+              "Mean O2 Production Rate (mL/s)",
+              "Protein Denaturation Index (Absorbance 280nm)",
+              "Observed System Pressure Change (kPa/s)"
+            ],
+            "rows": [
+              [
+                "20",
+                "0.42",
+                "0.05",
+                "1.2"
+              ],
+              [
+                "37",
+                "1.85",
+                "0.06",
+                "4.8"
+              ],
+              [
+                "45",
+                "1.20",
+                "0.28",
+                "2.9"
+              ],
+              [
+                "60",
+                "0.03",
+                "0.89",
+                "0.1"
+              ]
+            ],
+            "keyPoints": [
+              "Peak catalytic turnover occurs at 37°C prior to a precipitous decline above 40°C.",
+              "Absorbance at 280 nm quadruples between 37°C and 60°C, confirming extensive tertiary structure disruption."
+            ],
+            "notes": "Standard error of measurement: ±0.03 mL/s; substrate concentration held constant at 3.0 M H2O2."
+          },
+          "requiredVocab": [
+            "While evidence demonstrates that...",
+            "This assertion is qualified by...",
+            "A critical nuance lies in..."
+          ],
+          "structureRule": "Execute a 3-part evaluation: 1. Validate the initial kinetic increase up to physiological temperature using quantitative data; 2. Counter-balance with structural denaturation evidence at extreme thermal thresholds; 3. Formulate a nuanced concluding judgment regarding kinetic optimization limits.",
           "bannedWords": [
             "and then",
             "so",
