@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-07T05:13:59.647828+00:00",
-  "totalDays": 36,
+  "lastUpdated": "2026-12-08T09:03:08.240935+00:00",
+  "totalDays": 37,
   "days": [
     {
       "day": 1,
@@ -2989,6 +2989,81 @@
             "so",
             "because",
             "like"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 37,
+      "date": "2026-12-08",
+      "tasks": [
+        {
+          "id": "day37-task1",
+          "subject": "Humanities",
+          "subCategory": "Colonial Economic History",
+          "commandTerm": "Analyze",
+          "commandTermDefinition": "Break down in order to bring out the essential elements or structure. (To identify parts and relationships, interpret patterns, and reach conclusions).",
+          "targetWordCount": "120-150 words",
+          "title": "Structural Analysis of Colonial Land Revenue Directives",
+          "prompt": "Analyze the structural mechanisms through which colonial land taxation policy restructured traditional agrarian production systems using the provided archival directive.",
+          "stimulus": {
+            "type": "primary_source",
+            "title": "Official Revenue Dispatch, Bengal Presidency (1888)",
+            "content": "\"The enforcement of fixed cash assessments must be maintained irrespective of seasonal yield fluctuations. Local zamindars are hereby empowered to distrain land holdings of peasant cultivators defaulting on quarterly coin payments, facilitating the conversion of customary tenure into transferable private property for export-oriented cultivation.\"",
+            "keyPoints": [
+              "Mandatory cash taxation replaced traditional flexible crop-sharing arrangements.",
+              "Enforced land distraint (confiscation) upon cash payment default.",
+              "Systematic conversion of agrarian land from subsistence farming to export crop production."
+            ],
+            "notes": "Historical context: Directive enacted during severe drought conditions; cash mandates forced peasants to cultivate indigo and opium for foreign trade rather than grain."
+          },
+          "requiredVocab": [
+            "It is crucial to recognize that...",
+            "This is underpinned by the fact that...",
+            "Consequently, it becomes clear that..."
+          ],
+          "structureRule": "Construct a 3-step analytical framework: Deconstruct the policy mechanism -> synthesize how cash requirements altered agrarian incentives -> deduce long-term systemic vulnerability without using personal pronouns.",
+          "bannedWords": [
+            "I think",
+            "In my opinion",
+            "because",
+            "bad",
+            "good",
+            "so"
+          ]
+        },
+        {
+          "id": "day37-task2",
+          "subject": "Sciences",
+          "subCategory": "Environmental Chemistry",
+          "commandTerm": "Justify",
+          "commandTermDefinition": "Give valid reasons or evidence to support an answer or conclusion.",
+          "targetWordCount": "120-150 words",
+          "title": "Justification of Heavy Metal Effluent Remediation Protocols",
+          "prompt": "Justify the selection of Method B (Calcium Hydroxide Precipitation at pH 9.5) over Method A for industrial wastewater treatment based on the experimental log.",
+          "stimulus": {
+            "type": "experiment_log",
+            "title": "Trial Log #4: Heavy Metal Hydroxide Precipitation in Acid Mine Drainage",
+            "content": "Comparative evaluation of Cu²⁺ and Fe³⁺ ion removal efficiency from 500 mL industrial runoff samples. Method A utilized Sodium Hydroxide (NaOH) maintained at pH 8.0. Method B utilized Calcium Hydroxide (Ca(OH)₂) maintained at pH 9.5.",
+            "keyPoints": [
+              "Method A (pH 8.0, NaOH): 64.0% Cu²⁺ removal; residual effluent turbidity recorded at 45.0 NTU; flocculation time >25 minutes.",
+              "Method B (pH 9.5, Ca(OH)₂): 98.2% Cu²⁺ removal; residual effluent turbidity recorded at 3.2 NTU; immediate flocculation (<3 minutes).",
+              "Observed anomaly: Method A exhibited colloidal suspension stability due to insufficient hydroxide ion activity."
+            ],
+            "notes": "Regulatory standard: Environmental discharge mandates residual metal concentrations below 0.5 mg/L and turbidity below 5.0 NTU."
+          },
+          "requiredVocab": [
+            "The empirical evidence demonstrates that...",
+            "This selection is justified by...",
+            "Premised upon the chemical data..."
+          ],
+          "structureRule": "Formulate a 3-part justification logic: Explicitly state the optimal treatment method selection -> present comparative empirical metrics against regulatory benchmarks -> explain the thermodynamic equilibrium principles causing the performance disparity.",
+          "bannedWords": [
+            "and then",
+            "so",
+            "because",
+            "like",
+            "I think"
           ]
         }
       ]
