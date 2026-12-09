@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-08T09:03:08.240935+00:00",
-  "totalDays": 37,
+  "lastUpdated": "2026-12-09T08:36:13.499525+00:00",
+  "totalDays": 38,
   "days": [
     {
       "day": 1,
@@ -3064,6 +3064,80 @@
             "because",
             "like",
             "I think"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 38,
+      "date": "2026-12-09",
+      "tasks": [
+        {
+          "id": "day38-task1",
+          "subject": "Sciences",
+          "subCategory": "Environmental Toxicology & Water Remediation",
+          "commandTerm": "Evaluate",
+          "commandTermDefinition": "Make an appraisal by weighing up the strengths and limitations.",
+          "targetWordCount": "120-150 words",
+          "title": "Evaluation of Bioremediation vs. Chemical Precipitation for Industrial Decontamination",
+          "prompt": "Evaluate the viability of Mycoremediation compared to Traditional Lime Precipitation for treating cadmium-contaminated industrial wastewater based on the provided experimental log.",
+          "stimulus": {
+            "type": "experiment_log",
+            "title": "Protocol & Trial Results: Industrial Effluent Decontamination Log #409",
+            "content": "Trial 4B evaluated Mycoremediation (Pleurotus ostreatus fungal substrate) against Traditional Lime Precipitation across 500L batches of cadmium-heavy electroplating effluent over a 14-day observation window under controlled ambient conditions (22°C).",
+            "keyPoints": [
+              "Lime Precipitation achieved 99.4% heavy metal extraction within 2 hours, but produced 45 kg of toxic hazardous sludge requiring costly landfill sequestration.",
+              "Mycoremediation achieved 91.2% extraction over 10 days, converting metals into bio-accumulated fungal biomass processed into thermal bio-ash without generating wet hazardous sludge.",
+              "Lime processing required continuous post-treatment addition of sulfuric acid for neutralization; Mycoremediation naturally maintained a stable pH range (6.8–7.2)."
+            ],
+            "notes": "Regulatory standard EPA-842 mandates final cadmium concentrations strictly below 0.05 mg/L prior to municipal aquifer discharge."
+          },
+          "requiredVocab": [
+            "It is imperative to weigh the operational efficacy against...",
+            "This divergence is fundamentally underpinned by...",
+            "Consequently, while the former offers immediate efficiency, the latter presents..."
+          ],
+          "structureRule": "Formulate a 3-part evaluation: 1. Appraise initial removal efficiency versus hazardous byproduct generation; 2. Weigh chemical stabilization requirements against long-term operational feasibility; 3. Deduce a definitive judgment on overall ecological and regulatory viability.",
+          "bannedWords": [
+            "I think",
+            "In my opinion",
+            "because",
+            "bad",
+            "good",
+            "so"
+          ]
+        },
+        {
+          "id": "day38-task2",
+          "subject": "Design",
+          "subCategory": "Ergonomic Product Design & Material Science",
+          "commandTerm": "Explain",
+          "commandTermDefinition": "Give a detailed account including reasons or causes.",
+          "targetWordCount": "120-150 words",
+          "title": "Explanation of Material and Ergonomic Integration in Adaptive Utensil Handles",
+          "prompt": "Explain how integrating textured thermoplastic elastomer (TPE) and an enlarged asymmetrical palmar grip addresses the physical limitations of users with severe rheumatoid arthritis.",
+          "stimulus": {
+            "type": "design_brief",
+            "title": "Assistive Utensil Specifications: Persona & Physical Constraints Matrix (User ID: RA-882)",
+            "content": "Project Adaptive Dine mandates a modular utensil handle targeting adult users with Stage III Rheumatoid Arthritis. The condition causes severe ulnar deviation, reduced maximum grip force (<15 N), and joint inflammation triggered by concentrated mechanical stress.",
+            "keyPoints": [
+              "Maximum allowable grip force before pain onset: 12 N; standard cylindrical utensils demand approximately 35 N.",
+              "Palmar contact surface area must exceed 45 cm² to distribute compressive shear forces evenly across metacarpophalangeal joints.",
+              "Thermoplastic elastomer (TPE) with Shore A hardness 30 yields a high static friction coefficient (μ > 0.85) under dry and moist conditions."
+            ],
+            "notes": "Sanitation regulations mandate component stability under commercial dishwasher thermal cycles reaching 70°C."
+          },
+          "requiredVocab": [
+            "This structural modification stems from...",
+            "This rationale is further reinforced by the necessity to...",
+            "As a direct result of these ergonomic parameters..."
+          ],
+          "structureRule": "Construct a cause-and-effect explanatory sequence: 1. Identify specific physiological constraints of the user persona; 2. Detail how material properties mitigate required force application; 3. Link geometric surface expansion directly to mechanical force redistribution.",
+          "bannedWords": [
+            "and then",
+            "so",
+            "because",
+            "like"
           ]
         }
       ]
