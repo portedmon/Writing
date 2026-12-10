@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-09T08:36:13.499525+00:00",
-  "totalDays": 38,
+  "lastUpdated": "2026-12-10T12:04:50.162856+00:00",
+  "totalDays": 39,
   "days": [
     {
       "day": 1,
@@ -3133,6 +3133,80 @@
             "As a direct result of these ergonomic parameters..."
           ],
           "structureRule": "Construct a cause-and-effect explanatory sequence: 1. Identify specific physiological constraints of the user persona; 2. Detail how material properties mitigate required force application; 3. Link geometric surface expansion directly to mechanical force redistribution.",
+          "bannedWords": [
+            "and then",
+            "so",
+            "because",
+            "like"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 39,
+      "date": "2026-12-10",
+      "tasks": [
+        {
+          "id": "day39-task1",
+          "subject": "Design",
+          "subCategory": "Assistive Product Ergonomics",
+          "commandTerm": "Discuss",
+          "commandTermDefinition": "Offer a considered and balanced review that includes a range of arguments, factors or hypotheses.",
+          "targetWordCount": "120-150 words",
+          "title": "Evaluating Material Selection Constraints for a Pediatric Exoskeleton Joint",
+          "prompt": "Discuss the trade-offs between structural integrity, user ergonomics, and manufacturing scalability in selecting materials for a modular pediatric orthotic hinge based on the provided design brief.",
+          "stimulus": {
+            "type": "design_brief",
+            "title": "Design Brief: Target User Persona and Material Constraints for Pediatric Hinge Mechanism",
+            "content": "The design team requires an adjustable joint mechanism for pediatric lower-limb orthotics serving users aged 6–10. The unit must sustain cyclic dynamic loading while remaining lightweight to prevent user fatigue and gait asymmetry.",
+            "keyPoints": [
+              "Option A (Carbon Fiber Reinforced Polymer): Mass 110g; Tensile Strength 750 MPa; Material Cost $180/unit; High tooling expense.",
+              "Option B (Anodized 7075-T6 Aluminum): Mass 240g; Tensile Strength 570 MPa; Material Cost $45/unit; Recyclable; Moderate wear under fatigue.",
+              "Option C (Injection-Molded Polycarbonate): Mass 160g; Tensile Strength 70 MPa; Material Cost $12/unit; High vulnerability to micro-fracturing."
+            ],
+            "notes": "Regulatory standard ISO 22523 mandates a safety factor of 2.5 under maximum dynamic impact loads (600 N)."
+          },
+          "requiredVocab": [
+            "It is crucial to recognize that...",
+            "This is underpinned by the fact that...",
+            "Consequently, it becomes clear that..."
+          ],
+          "structureRule": "Construct a balanced comparative analysis: Evaluate structural viability under dynamic stress -> contrast ergonomic mass constraints against production costs -> deduce an optimal compromise for pediatric application.",
+          "bannedWords": [
+            "I think",
+            "In my opinion",
+            "because",
+            "bad",
+            "good",
+            "so"
+          ]
+        },
+        {
+          "id": "day39-task2",
+          "subject": "Humanities",
+          "subCategory": "Economic Geography & Urban Inequality",
+          "commandTerm": "Formulate",
+          "commandTermDefinition": "Express the relevant concept or argument systematically in a clear, precise manner.",
+          "targetWordCount": "120-150 words",
+          "title": "Formulating a Spatial Model for Urban Transit Equity",
+          "prompt": "Formulate an explanatory policy framework that addresses urban transit inequality, using evidence from the historical municipal planning archival excerpt.",
+          "stimulus": {
+            "type": "primary_source",
+            "title": "Archival Record: 1974 Municipal Transit Planning Commission Report",
+            "content": "\"Infrastructure investments were systematically concentrated in Quadrant Alpha, citing higher municipal tax yields per hectare. Quadrant Gamma, housing 42% of the industrial workforce, received 11% of municipal capital transit expenditure, resulting in average daily commute times exceeding 90 minutes for low-income wage earners.\"",
+            "keyPoints": [
+              "Capital allocation ratio: Quadrant Alpha received $4.20 per capita versus Quadrant Gamma's $0.30 per capita.",
+              "Employment accessibility index: 78% of high-wage jobs reachable within 30 minutes from Alpha; 14% reachable from Gamma.",
+              "Labor force attrition: Manufacturing plants in Gamma documented a 22% annual turnover attributed directly to transit unreliability."
+            ],
+            "notes": "Excerpt illustrates pre-reform municipal spatial organization prior to the 1982 Urban Equity Transit Mandate."
+          },
+          "requiredVocab": [
+            "The evidence directly demonstrates that...",
+            "This structural imbalance stems from...",
+            "To mitigate this spatial disparity, one must..."
+          ],
+          "structureRule": "Formulate a systematic explanatory model: State the underlying mechanism of spatial injustice using archival metrics -> trace its macroeconomic consequences on labor productivity -> articulate a corrective policy principle.",
           "bannedWords": [
             "and then",
             "so",
