@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-11T12:54:09.937409+00:00",
-  "totalDays": 40,
+  "lastUpdated": "2026-12-12T13:00:36.130944+00:00",
+  "totalDays": 41,
   "days": [
     {
       "day": 1,
@@ -3286,6 +3286,82 @@
             "so",
             "because",
             "like"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 41,
+      "date": "2026-12-12",
+      "tasks": [
+        {
+          "id": "day41-task1",
+          "subject": "Sciences",
+          "subCategory": "Environmental Chemistry",
+          "commandTerm": "To what extent",
+          "commandTermDefinition": "Consider the efficacy or validity of an argument or hypothesis; identify nuances and counter-perspectives.",
+          "targetWordCount": "120-150 words",
+          "title": "Evaluating Catalytic Converter Efficacy Under Thermal Anomaly Conditions",
+          "prompt": "To what extent do high-temperature thermal anomalies compromise the operational efficacy and regulatory compliance of platinum-rhodium catalytic converters?",
+          "stimulus": {
+            "type": "experiment_log",
+            "title": "Experimental Log & Anomaly Observation: Thermal Aging Trial #408-B",
+            "content": "A 500-hour accelerated thermal aging trial was conducted on a dual-bed platinum-rhodium (Pt-Rh) catalytic substrate subject to periodic high-temperature excursions simulating extreme operational loads.",
+            "keyPoints": [
+              "Baseline efficiency at 400°C: 98.2% NOx reduction, 97.5% CO oxidation.",
+              "Thermal anomaly event at Hour 320 (1050°C sustained for 15 minutes): Sintering detected via X-ray diffraction; active noble metal surface area decreased by 34%.",
+              "Post-anomaly efficiency at 400°C: 71.4% NOx reduction, 82.0% CO oxidation."
+            ],
+            "notes": "EU Stage VI regulatory standards mandate a minimum sustained NOx conversion efficiency of 85.0% across the operational lifespan of the vehicle."
+          },
+          "requiredVocab": [
+            "It is crucial to recognize that...",
+            "This degradation is underpinned by...",
+            "Consequently, the empirical evidence demonstrates..."
+          ],
+          "structureRule": "Construct a 3-step evaluation: Explicitly state the degree of compromise -> synthesize physical catalyst sintering data against regulatory thresholds -> evaluate the systemic limits of thermal durability in emissions control.",
+          "bannedWords": [
+            "I think",
+            "In my opinion",
+            "because",
+            "bad",
+            "good",
+            "so"
+          ]
+        },
+        {
+          "id": "day41-task2",
+          "subject": "Personal Project",
+          "subCategory": "Ergonomic Product Design",
+          "commandTerm": "Analyze",
+          "commandTermDefinition": "Break down in order to bring out the essential elements or structure. (To identify parts and relationships, interpret patterns, and reach conclusions).",
+          "targetWordCount": "120-150 words",
+          "title": "Analyzing Ergonomic Constraints in Assistive Learning Interface Architecture",
+          "prompt": "Analyze how the physical and cognitive user constraints outlined in the design brief dictate the structural specifications of the adaptive input keyboard.",
+          "stimulus": {
+            "type": "design_brief",
+            "title": "Design Brief & User Persona: Project Horizon (Assistive Ergonomic Keyboard)",
+            "content": "Project Horizon targets secondary school learners exhibiting fine motor control spasticity and rapid visual fatigue during digital assessments. The device must balance physical accessibility with error-prevention mechanisms.",
+            "keyPoints": [
+              "Physical Constraint: Actuation force must not exceed 0.25 N to minimize muscular strain, while requiring 1.5 mm mechanical travel to prevent accidental double-strikes caused by tremors.",
+              "Visual Constraint: Keycaps must adhere to a WCAG AAA minimum contrast ratio of 7:1 and isolate critical input zones within a 30-degree visual cone.",
+              "Spatial Constraint: Overall enclosure dimensions are restricted to 350 mm x 200 mm to maintain compatibility with standard student desk surfaces."
+            ],
+            "notes": "User testing logs reveal a 40% drop in muscular fatigue when actuation force is under 0.3 N, but erroneous key activations increase by 60% without mechanical tactile travel."
+          },
+          "requiredVocab": [
+            "A detailed examination reveals that...",
+            "This structural relationship is exemplified by...",
+            "Thus, the design specifications directly resolve..."
+          ],
+          "structureRule": "Construct a 3-part analysis: Identify key physical and visual user constraints -> examine how specific design parameters address these constraints -> deduce how the mechanical travel requirement reconciles the conflict between input force and typing accuracy.",
+          "bannedWords": [
+            "and then",
+            "so",
+            "because",
+            "like",
+            "I think",
+            "good"
           ]
         }
       ]
