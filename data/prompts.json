@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-12T13:00:36.130944+00:00",
-  "totalDays": 41,
+  "lastUpdated": "2026-12-15T17:40:18.301953+00:00",
+  "totalDays": 42,
   "days": [
     {
       "day": 1,
@@ -3362,6 +3362,123 @@
             "like",
             "I think",
             "good"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 42,
+      "date": "2026-12-15",
+      "tasks": [
+        {
+          "id": "day42-task1",
+          "subject": "Design",
+          "subCategory": "Ergonomic Product Design",
+          "commandTerm": "Justify",
+          "commandTermDefinition": "Give valid reasons or evidence to support an answer or conclusion.",
+          "targetWordCount": "120-150 words",
+          "title": "Justifying Material Selection for Assistive Ergonomic Utensils",
+          "prompt": "Justify the selection of thermoplastic polyurethane (TPU) over silicone elastomer for the adaptive handle component of an assistive dining utensil tailored for individuals with rheumatoid arthritis.",
+          "stimulus": {
+            "type": "design_brief",
+            "title": "Design Specification Brief: Project Adaptive-Grip v4",
+            "content": "The assistive utensil must cater to individuals exhibiting compromised pinch force (<15 N) and joint inflammation. The handle material must withstand sustained mechanical deformation, maintain structural integrity during thermal sterilization (85°C), and achieve a high coefficient of static friction under wet conditions without exuding toxic plasticizers.",
+            "keyPoints": [
+              "Target User Group: Adults with Stage III Rheumatoid Arthritis (reduced grip force capacity)",
+              "Thermal Threshold: Dishwasher sterilization cycle standard at 85°C",
+              "Material Constraint: Non-leaching, zero phthalates/volatile organic compounds (VOCs)",
+              "Mechanical Constraint: Tensile modulus must balance tactile softness with anti-slippage rigidity"
+            ],
+            "notes": "Failure to maintain thermal and structural stability results in micro-fissures that harbor bacterial pathogens."
+          },
+          "requiredVocab": [
+            "It is crucial to recognize that...",
+            "This is underpinned by the fact that...",
+            "Consequently, it becomes clear that..."
+          ],
+          "structureRule": "Construct a 3-step validation framework: 1. Assert the material selection aligned with user ergonomic needs -> 2. Synthesize physical material properties against stimulus constraints -> 3. Deduce long-term functional and hygienic viability.",
+          "bannedWords": [
+            "I think",
+            "In my opinion",
+            "because",
+            "bad",
+            "good",
+            "so"
+          ]
+        },
+        {
+          "id": "day42-task2",
+          "subject": "Sciences",
+          "subCategory": "Enzymatic Reaction Kinetics",
+          "commandTerm": "Evaluate",
+          "commandTermDefinition": "Make an appraisal by weighing up the strengths and limitations.",
+          "targetWordCount": "120-150 words",
+          "title": "Evaluating Experimental Methodology in Catalase Denaturation Assays",
+          "prompt": "Evaluate the validity and reliability of the experimental protocol used to determine the optimum temperature of bovine catalase.",
+          "stimulus": {
+            "type": "experiment_log",
+            "title": "Investigation Log: Catalase Gas Yield vs. Temperature",
+            "content": "Catalase activity was quantified by collecting O2 gas volume (mL) produced in 30 seconds via a 50 mL gas syringe (±0.1 mL resolution). Water baths were pre-set to 20°C, 37°C, 50°C, and 70°C. Temperature was measured at initial setup via glass thermometer; ambient incubation temperature was not actively monitored during the 5-minute reaction window.",
+            "headers": [
+              "Temp (°C)",
+              "Trial 1 O2 (mL)",
+              "Trial 2 O2 (mL)",
+              "Trial 3 O2 (mL)",
+              "Mean O2 (mL)",
+              "Qualitative Anomalies"
+            ],
+            "rows": [
+              [
+                "20",
+                "4.2",
+                "4.5",
+                "4.1",
+                "4.27",
+                "Steady gas bubble progression"
+              ],
+              [
+                "37",
+                "12.8",
+                "13.1",
+                "9.4",
+                "11.77",
+                "Trial 3: 10-second delay in syringe attachment"
+              ],
+              [
+                "50",
+                "8.5",
+                "8.3",
+                "8.6",
+                "8.47",
+                "Mild cloudiness observed in solution"
+              ],
+              [
+                "70",
+                "0.0",
+                "0.1",
+                "0.0",
+                "0.03",
+                "Immediate enzyme precipitation"
+              ]
+            ],
+            "keyPoints": [
+              "High volumetric measurement precision using calibrated gas syringe (±0.1 mL)",
+              "Significant variance in 37°C Trial 3 caused by manual operational delay",
+              "Uncontrolled variable: Ambient temperature fluctuation during incubation period"
+            ],
+            "notes": "Appraisal must balance high instrument precision against systematic procedural errors and human timing anomalies."
+          },
+          "requiredVocab": [
+            "A critical limitation of this methodology is...",
+            "Notwithstanding these procedural flaws...",
+            "Therefore, the internal validity is compromised due to..."
+          ],
+          "structureRule": "Construct a balanced appraisal: 1. Identify methodological strengths (instrument precision) -> 2. Analyze procedural vulnerabilities and operational anomalies -> 3. Formulate a final judgment regarding overall data reliability.",
+          "bannedWords": [
+            "and then",
+            "so",
+            "because",
+            "like"
           ]
         }
       ]
