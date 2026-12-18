@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-17T03:55:50.416071+00:00",
-  "totalDays": 44,
+  "lastUpdated": "2026-12-18T03:15:31.853579+00:00",
+  "totalDays": 45,
   "days": [
     {
       "day": 1,
@@ -3626,6 +3626,83 @@
             "so",
             "because",
             "like"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 45,
+      "date": "2026-12-18",
+      "tasks": [
+        {
+          "id": "day45-task1",
+          "subject": "Design",
+          "subCategory": "Ergonomic Product Design",
+          "commandTerm": "Outline",
+          "commandTermDefinition": "Give a brief summary of the essential features or general principles.",
+          "targetWordCount": "120-150 words",
+          "title": "Outline Ergonomic Design Solutions for Adaptive Kitchen Utensils",
+          "prompt": "Outline a multi-faceted design solution for an adaptive kitchen utensil set based on the anthropometric user persona and technical constraints provided in the design brief.",
+          "stimulus": {
+            "type": "design_brief",
+            "title": "Design Brief: Universal Kitchen Utensils for Elderly Users with Rheumatoid Arthritis",
+            "content": "The client requires a modular kitchen utensil set engineered for individuals experiencing severe grip strength degradation (50-70% reduction in peak force). Utensils must minimize wrist pronation, maintain thermal insulation, and ensure structural compliance with ISO 9241-210 human-centered design standards.",
+            "keyPoints": [
+              "Maximum permissible operational grip force: 12 N",
+              "Handle geometry requirement: 42-45 mm diameter with high-friction elastomeric overmolding",
+              "Mass threshold per unit: strictly below 85 g to prevent musculoskeletal fatigue"
+            ],
+            "notes": "All materials must withstand commercial dishwasher thermal sterilization cycles (85°C) without polymer delamination."
+          },
+          "requiredVocab": [
+            "It is crucial to recognize that...",
+            "This design choice is underpinned by the fact that...",
+            "Consequently, it becomes clear that..."
+          ],
+          "structureRule": "Construct a 3-step logical outline: Identify primary physiological constraint -> detail structural and material design features -> justify how specifications fulfill ISO human factor parameters without using subjective opinion phrases.",
+          "bannedWords": [
+            "I think",
+            "In my opinion",
+            "because",
+            "bad",
+            "good",
+            "so"
+          ]
+        },
+        {
+          "id": "day45-task2",
+          "subject": "Humanities",
+          "subCategory": "Economic History & Imperialism",
+          "commandTerm": "To what extent",
+          "commandTermDefinition": "Consider the efficacy or validity of an argument or hypothesis; identify nuances and counter-perspectives.",
+          "targetWordCount": "120-150 words",
+          "title": "Evaluating Economic Determinism in Late 19th-Century European Imperialism",
+          "prompt": "To what extent was late 19th-century European imperial expansion driven predominantly by domestic capital accumulation and raw material demands, as opposed to geopolitical rivalries?",
+          "stimulus": {
+            "type": "primary_source",
+            "title": "Archival Excerpt: Jules Ferry, Speech before the French Chamber of Deputies (1885)",
+            "content": "\"Colonial policy is the daughter of industrial policy. For rich countries, where capital abundantly accumulates, export of capital is a central motor of economic vitality... But gentlemen, there is another side to this question: the geopolitical imperative of securing strategic naval coaling stations before rival European powers preemptively claim control.\"",
+            "keyPoints": [
+              "Industrial surplus and capital deployment identified as primary economic engines for overseas expansion.",
+              "Preemptive acquisition of maritime coaling bases highlighted as an essential non-economic geopolitical driver.",
+              "Domestic market saturation framed as a catalyst for territorial annexation."
+            ],
+            "notes": "Contextualize within the Scramble for Africa (1881–1914) and Hobson-Lenin theories of economic imperialism."
+          },
+          "requiredVocab": [
+            "While evidence highlights...",
+            "This perspective is nuanced by...",
+            "Ultimately, one must evaluate..."
+          ],
+          "structureRule": "Synthesize a counter-weighted thesis: Assert the economic determinism argument using source evidence -> integrate the counter-perspective of strategic geopolitical rivalry -> render a definitive judgment on which factor exerted greater structural influence.",
+          "bannedWords": [
+            "and then",
+            "so",
+            "because",
+            "like",
+            "I think",
+            "good",
+            "bad"
           ]
         }
       ]
