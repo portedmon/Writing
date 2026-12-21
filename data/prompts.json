@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-19T03:08:25.264289+00:00",
-  "totalDays": 46,
+  "lastUpdated": "2026-12-21T03:09:13.741443+00:00",
+  "totalDays": 47,
   "days": [
     {
       "day": 1,
@@ -3777,6 +3777,82 @@
             "so",
             "because",
             "like"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 47,
+      "date": "2026-12-21",
+      "tasks": [
+        {
+          "id": "day47-task1",
+          "subject": "Sciences",
+          "subCategory": "Ecotoxicology & Industrial Water Treatment",
+          "commandTerm": "Evaluate",
+          "commandTermDefinition": "Make an appraisal by weighing up the strengths and limitations.",
+          "targetWordCount": "120-150 words",
+          "title": "Comparative Efficacy of Bioremediation vs. Chemical Precipitation",
+          "prompt": "Evaluate the operational viability of bioremediation using Pseudomonas putida as a primary replacement for chemical precipitation in industrial wastewater treatment facilities.",
+          "stimulus": {
+            "type": "experiment_log",
+            "title": "Longitudinal 14-Day Effluent Treatment Trial Log",
+            "content": "A 14-day laboratory trial assessed the removal efficacy of dissolved Cadmium (Cd2+) from industrial effluent using Pseudomonas putida bio-adsorption versus traditional calcium hydroxide [Ca(OH)2] chemical precipitation under variable pH conditions.",
+            "keyPoints": [
+              "Bio-adsorption reduced Cd2+ concentration from 45.0 mg/L to 1.2 mg/L at pH 7.0, but efficiency dropped by 68% when effluent pH fell below 4.5.",
+              "Chemical precipitation consistently achieved a final concentration of 0.4 mg/L independent of pH, but produced 4.2 kg of hazardous toxic sludge per 1000 L treated.",
+              "Direct operational expenses were calculated at $12/m³ for bio-adsorption versus $28/m³ for chemical precipitation."
+            ],
+            "notes": "Regulatory limit for Cd2+ discharge into municipal waterways is strictly < 0.5 mg/L. Toxic sludge disposal incurs an extra regulatory compliance fee of $15/kg."
+          },
+          "requiredVocab": [
+            "While bio-adsorption offers significant economic advantages...",
+            "This limitation is compounded by...",
+            "Consequently, a hybrid implementation strategy becomes indispensable..."
+          ],
+          "structureRule": "Formulate a balanced evaluation: Assert comparative trade-offs -> weigh environmental regulatory compliance against fiscal efficiency using empirical metrics -> deduce an evidence-based operational recommendation.",
+          "bannedWords": [
+            "I think",
+            "In my opinion",
+            "because",
+            "bad",
+            "good",
+            "so"
+          ]
+        },
+        {
+          "id": "day47-task2",
+          "subject": "Personal Project",
+          "subCategory": "Ergonomic Product Design & Accessibility",
+          "commandTerm": "Explain",
+          "commandTermDefinition": "Give a detailed account including reasons or causes.",
+          "targetWordCount": "120-150 words",
+          "title": "Design Specifications for Adaptive Assistive Utensils",
+          "prompt": "Explain how the specified user constraints and technical criteria dictate the structural design and material selection for the adaptive utensil Personal Project.",
+          "stimulus": {
+            "type": "design_brief",
+            "title": "Design Brief: Self-Stabilizing Utensil for Tremor Patients",
+            "content": "This Personal Project aims to engineer an affordable, self-stabilizing utensil handle for elderly users suffering from severe essential tremors (hand vibration frequency: 4–8 Hz). The product must balance user comfort, sanitation requirements, and mechanical functionality.",
+            "keyPoints": [
+              "Constraint 1: Maximum total tool mass must not exceed 180 grams to prevent acute muscular fatigue during 20-minute meal periods.",
+              "Constraint 2: Handle exterior requires overmolded medical-grade silicone (Shore hardness 40A) to optimize friction under low grip-force conditions (F < 15 N).",
+              "Constraint 3: Internal active counter-balancing circuitry must be completely enclosed within an IP67 waterproof housing to enable dishwasher thermal disinfection."
+            ],
+            "notes": "Target demographic user interviews revealed a 78% abandonment rate for prior market alternatives, primarily caused by device mass exceeding 250 grams and complex manual cleaning procedures."
+          },
+          "requiredVocab": [
+            "This choice is primarily driven by...",
+            "In order to mitigate the risk of...",
+            "The integration of these design parameters demonstrates..."
+          ],
+          "structureRule": "Construct a causal explanation: Identify target user physical limitations -> connect each design constraint directly to its biomechanical or operational necessity -> detail the overall functional outcome achieved.",
+          "bannedWords": [
+            "and then",
+            "so",
+            "because",
+            "like",
+            "I think",
+            "good"
           ]
         }
       ]
