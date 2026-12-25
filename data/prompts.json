@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-24T04:08:33.898274+00:00",
-  "totalDays": 49,
+  "lastUpdated": "2026-12-25T03:53:08.067771+00:00",
+  "totalDays": 50,
   "days": [
     {
       "day": 1,
@@ -3996,6 +3996,81 @@
             "As a direct result of..."
           ],
           "structureRule": "Follow a sequential outline framework: Identify the initial chemical catalyst -> summarize the biological cascade -> state the biochemical endpoint (hypoxia).",
+          "bannedWords": [
+            "and then",
+            "so",
+            "because",
+            "like"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 50,
+      "date": "2026-12-25",
+      "tasks": [
+        {
+          "id": "day50-task1",
+          "subject": "Sciences",
+          "subCategory": "Ecotoxicology & Industrial Chemistry",
+          "commandTerm": "To what extent",
+          "commandTermDefinition": "Consider the efficacy or validity of an argument or hypothesis; identify nuances and counter-perspectives.",
+          "targetWordCount": "120-150 words",
+          "title": "Assessment of Biochar-Assisted Phytoremediation Efficacy",
+          "prompt": "To what extent does the integration of biochar-assisted phytoremediation mitigate soil lead (Pb) bioavailability without compromising soil microbial respiration rates?",
+          "stimulus": {
+            "type": "experiment_log",
+            "title": "Trial Log: Soil Decontamination Protocol #409-B",
+            "content": "An 8-week mesocosm trial evaluated Helianthus annuus paired with hardwood biochar (5% w/w) in soil contaminated with 850 mg/kg lead (Pb). Plant tissue accumulation of Pb increased by 310%, reducing free bioavailable Soil-Pb from 850 mg/kg to 120 mg/kg. However, soil basal respiration rates decreased by 18% in Week 6 before stabilizing.",
+            "keyPoints": [
+              "Bioavailable Pb reduced from 850 mg/kg to 120 mg/kg within 56 days.",
+              "Shoot biomass lead sequestration peaked at 4,200 mg/kg dry weight.",
+              "Microbial basal respiration dropped by 18% during Week 6, indicating transient metabolic stress."
+            ],
+            "notes": "Maximum safe agricultural regulatory threshold for bioavailable Pb is 100 mg/kg."
+          },
+          "requiredVocab": [
+            "It is crucial to recognize that...",
+            "This is underpinned by the fact that...",
+            "Consequently, it becomes clear that..."
+          ],
+          "structureRule": "State thesis evaluating systemic efficacy -> analyze quantitative reductions against regulatory standards -> evaluate ecological trade-offs (microbial stress) -> form a nuanced concluding judgment.",
+          "bannedWords": [
+            "I think",
+            "In my opinion",
+            "because",
+            "bad",
+            "good",
+            "so"
+          ]
+        },
+        {
+          "id": "day50-task2",
+          "subject": "Design",
+          "subCategory": "Ergonomic Product Design & Assistive Technology",
+          "commandTerm": "Analyze",
+          "commandTermDefinition": "Break down in order to bring out the essential elements or structure. (To identify parts and relationships, interpret patterns, and reach conclusions).",
+          "targetWordCount": "120-150 words",
+          "title": "Ergonomic & Structural Analysis of an Assistive Upper-Limb Exoskeleton",
+          "prompt": "Analyze how the physical parameters and ergonomic constraints of the ExoGrip-V3 design brief resolve the tension between user mobility and structural load distribution.",
+          "stimulus": {
+            "type": "design_brief",
+            "title": "Design Brief Excerpt: ExoGrip-V3 Mobility Harness",
+            "content": "The ExoGrip-V3 aims to assist geriatric patients with muscular dystrophy during daily lifting tasks. The harness must support up to 15 kg of static load while maintaining total structural weight under 2.8 kg. Mechanical actuation must align precisely with the glenohumeral joint pivot while avoiding localized tissue compression exceeding 30 kPa.",
+            "keyPoints": [
+              "Maximum chassis weight limit: 2.8 kg using carbon-reinforced polymer.",
+              "Static load capacity: 15 kg with safety factor of 1.5.",
+              "Maximum allowed contact pressure on user shoulder: 30 kPa.",
+              "Target user group: Geriatric users (65+ years) with reduced grip strength."
+            ],
+            "notes": "Excessive peak pressure (>35 kPa) risks microvascular occlusion in frail epidermal layers."
+          },
+          "requiredVocab": [
+            "This structural relationship highlights...",
+            "Central to this iteration is...",
+            "To optimize functional utility..."
+          ],
+          "structureRule": "Identify primary design constraints -> analyze how material selection and joint alignment resolve load-to-weight demands -> evaluate ergonomic trade-offs regarding pressure limits -> synthesize overall design viability.",
           "bannedWords": [
             "and then",
             "so",
