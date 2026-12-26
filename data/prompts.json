@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25T03:53:08.067771+00:00",
-  "totalDays": 50,
+  "lastUpdated": "2026-12-26T03:51:27.799517+00:00",
+  "totalDays": 51,
   "days": [
     {
       "day": 1,
@@ -4071,6 +4071,81 @@
             "To optimize functional utility..."
           ],
           "structureRule": "Identify primary design constraints -> analyze how material selection and joint alignment resolve load-to-weight demands -> evaluate ergonomic trade-offs regarding pressure limits -> synthesize overall design viability.",
+          "bannedWords": [
+            "and then",
+            "so",
+            "because",
+            "like"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 51,
+      "date": "2026-12-26",
+      "tasks": [
+        {
+          "id": "day51-task1",
+          "subject": "Design",
+          "subCategory": "Ergonomic Product Design",
+          "commandTerm": "Justify",
+          "commandTermDefinition": "Give valid reasons or evidence to support an answer or conclusion.",
+          "targetWordCount": "120-150 words",
+          "title": "Justification of Adaptive Grip Geometry for Arthritic Users",
+          "prompt": "Justify the selection of Silicone Elastomer (Shore A 30) over Anodized Aluminum for the secondary outer handle of an adaptive eating utensil designed for elderly users with rheumatoid arthritis.",
+          "stimulus": {
+            "type": "design_brief",
+            "title": "Design Specifications & User Persona: Project AdaptGrip",
+            "content": "User Persona: Elderly individuals experiencing stage-3 rheumatoid arthritis featuring limited pinch force (< 15 N) and chronic joint inflammation. High thermal sensitivity and diminished tactile friction necessitate an optimized ergonomic interface design.",
+            "keyPoints": [
+              "Frictional Coefficient: Silicone Elastomer (Shore A 30) exhibits a static friction coefficient of 0.85 against human skin, compared to 0.28 for Anodized Aluminum.",
+              "Thermal Conductivity: Aluminum (205 W/m·K) induces cold-shock discomfort, whereas Silicone (0.2 W/m·K) maintains thermal neutrality during use.",
+              "Pressure Distribution: Molded silicone deformability distributes localized palmar force, maintaining contact stress under the 25 kPa pain threshold."
+            ],
+            "notes": "Constraint: The product must withstand automated dishwasher sanitization cycles (70°C) without structural degradation while preventing user micro-trauma."
+          },
+          "requiredVocab": [
+            "This selection is fundamentally underpinned by...",
+            "It is imperative to recognize that...",
+            "Consequently, the empirical evidence dictates..."
+          ],
+          "structureRule": "Construct a 3-step validation framework: Explicitly state the material selection -> synthesize physical property evidence against user constraints -> deduce how the choice mitigates anatomical stress.",
+          "bannedWords": [
+            "I think",
+            "In my opinion",
+            "because",
+            "bad",
+            "good",
+            "so"
+          ]
+        },
+        {
+          "id": "day51-task2",
+          "subject": "Humanities",
+          "subCategory": "Economic History",
+          "commandTerm": "Evaluate",
+          "commandTermDefinition": "Make an appraisal by weighing up the strengths and limitations.",
+          "targetWordCount": "120-150 words",
+          "title": "Evaluation of Urban Sanitation Reforms in Industrial Manchester",
+          "prompt": "Evaluate the effectiveness of the Parliamentary Public Health Act of 1875 in resolving urban municipal crises in late 19th-century British industrial centers.",
+          "stimulus": {
+            "type": "primary_source",
+            "title": "Archival Excerpt: Parliamentary Select Committee Report on Urban Mortality (1878)",
+            "content": "\"The enforcement of mandatory drainage infrastructure and building setback regulations under the 1875 Act has demonstrably reduced localized cholera outbreaks in factory wards by 34%. However, landlords frequently pass construction levies directly onto tenant rents, driving acute overcrowding in uninspected periphery tenements.\"",
+            "keyPoints": [
+              "Strength: Systemic decline in waterborne bacterial transmission following standardized arterial sewerage mandates.",
+              "Strength: Legal empowerment of municipal sanitary inspectors to condemn substandard dwelling structures.",
+              "Limitation: Severe financial pass-through mechanisms exacerbated slum density beyond official municipal boundaries.",
+              "Limitation: Absence of concurrent rent stabilization legislation rendered improved housing economically inaccessible."
+            ],
+            "notes": "Contextual requirement: The evaluation must balance public health epidemiological gains against immediate socio-economic displacement."
+          },
+          "requiredVocab": [
+            "While the legislation undeniably demonstrated...",
+            "Conversely, a critical limitation emerges from...",
+            "On balance, the systemic efficacy was compromised by..."
+          ],
+          "structureRule": "Construct a balanced analytical framework: Appraise primary epidemiological achievements using stimulus data -> contrast with unintended socio-economic drawbacks -> formulate a definitive verdict on overall legislative impact.",
           "bannedWords": [
             "and then",
             "so",
