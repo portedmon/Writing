@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-26T03:51:27.799517+00:00",
-  "totalDays": 51,
+  "lastUpdated": "2026-12-28T03:55:18.313646+00:00",
+  "totalDays": 52,
   "days": [
     {
       "day": 1,
@@ -4146,6 +4146,80 @@
             "On balance, the systemic efficacy was compromised by..."
           ],
           "structureRule": "Construct a balanced analytical framework: Appraise primary epidemiological achievements using stimulus data -> contrast with unintended socio-economic drawbacks -> formulate a definitive verdict on overall legislative impact.",
+          "bannedWords": [
+            "and then",
+            "so",
+            "because",
+            "like"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 52,
+      "date": "2026-12-28",
+      "tasks": [
+        {
+          "id": "day52-task1",
+          "subject": "Humanities",
+          "subCategory": "Economic Geography",
+          "commandTerm": "Explain",
+          "commandTermDefinition": "Give a detailed account including reasons or causes.",
+          "targetWordCount": "120-150 words",
+          "title": "Socio-Economic Dynamics of Post-Industrial Urban Decay",
+          "prompt": "Explain the underlying causal factors and systemic socio-economic consequences of municipal disinvestment based on the provided primary source excerpt.",
+          "stimulus": {
+            "type": "primary_source",
+            "title": "Archival Municipal Report on Industrial Relocation (1984)",
+            "content": "The abrupt cessation of manufacturing operations at the central foundry precipitously reduced municipal property tax receipts by 42% over a thirty-six-month window. Consequently, capital allocation for municipal public transit and infrastructure maintenance stagnated, triggering out-migration among skilled wage earners toward suburban commercial corridors.",
+            "keyPoints": [
+              "Municipal tax revenue collapsed by 42% within three years due to industrial closure.",
+              "Infrastructure investment stagnated, undermining civic transit networks.",
+              "Demographic flight of skilled labour created localized structural unemployment."
+            ],
+            "notes": "Explanations must explicitly link industrial capital flight to revenue contraction and subsequent demographic shifts."
+          },
+          "requiredVocab": [
+            "It is crucial to recognize that...",
+            "This structural shift is underpinned by...",
+            "Consequently, it becomes clear that..."
+          ],
+          "structureRule": "Construct a 3-step explanatory logic: Identify the primary economic catalyst -> detail the operational impact on municipal revenue -> deduce the systemic demographic consequence.",
+          "bannedWords": [
+            "I think",
+            "In my opinion",
+            "because",
+            "bad",
+            "good",
+            "so"
+          ]
+        },
+        {
+          "id": "day52-task2",
+          "subject": "Personal Project",
+          "subCategory": "Product Design & Ergonomics",
+          "commandTerm": "Discuss",
+          "commandTermDefinition": "Offer a considered and balanced review that includes a range of arguments, factors or hypotheses.",
+          "targetWordCount": "120-150 words",
+          "title": "Material Trade-offs in Ergonomic Classroom Seating",
+          "prompt": "Discuss the trade-offs between environmental sustainability, structural integrity, and manufacturing expenditure when selecting materials for sensory-friendly classroom furniture.",
+          "stimulus": {
+            "type": "design_brief",
+            "title": "Ergonomic Task Seating Material Analysis & Testing Protocol",
+            "content": "The Personal Project initiative targets flexible seating solutions for neurodivergent students using 100% post-consumer recycled high-density polyethylene (HDPE). Stress testing indicates a 35% reduction in ultimate tensile strength under cyclic load conditions compared to virgin polymer composites.",
+            "keyPoints": [
+              "Recycled HDPE lowers raw material costs by 40% and significantly reduces ecological footprint.",
+              "Tensile strength drops by 35%, increasing structural fatigue failure risk under prolonged dynamic loads.",
+              "User trial data emphasizes the necessity of high structural stability for repetitive movement sensory needs."
+            ],
+            "notes": "Evaluation must balance ecological benefits against durability specifications and student safety guidelines."
+          },
+          "requiredVocab": [
+            "While proponents argue that...",
+            "Conversely, empirical data reveals...",
+            "A balanced appraisal suggests that..."
+          ],
+          "structureRule": "Construct a balanced 3-part evaluation: Evaluate the ecological and financial advantages -> analyze the mechanical strength trade-offs and safety risks -> synthesize an evidence-based recommendation.",
           "bannedWords": [
             "and then",
             "so",
