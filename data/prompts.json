@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-28T03:55:18.313646+00:00",
-  "totalDays": 52,
+  "lastUpdated": "2026-12-29T05:18:19.280335+00:00",
+  "totalDays": 53,
   "days": [
     {
       "day": 1,
@@ -4225,6 +4225,82 @@
             "so",
             "because",
             "like"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 53,
+      "date": "2026-12-29",
+      "tasks": [
+        {
+          "id": "day53-task1",
+          "subject": "Sciences",
+          "subCategory": "Environmental Chemistry",
+          "commandTerm": "Formulate",
+          "commandTermDefinition": "Express the relevant concept or argument systematically in a clear, precise manner.",
+          "targetWordCount": "120-150 words",
+          "title": "Ecotoxicological Impact of Microplastic Leachates",
+          "prompt": "Formulate a systematic hypothesis detailing the biochemical mechanism through which increasing microplastic leachate concentrations induce mortality in aquatic microinvertebrates based on the experimental log.",
+          "stimulus": {
+            "type": "experiment_log",
+            "title": "96-Hour Ecotoxicity Assay: Daphnia magna Exposure to Bisphenol-A (BPA) Leachates",
+            "content": "A controlled bioassay measured the physiological response of Daphnia magna subjected to varying concentrations of synthetic leachate over a 96-hour period. Bioaccumulation markers and thoracic limb filtering rates were recorded at 24-hour intervals.",
+            "keyPoints": [
+              "Control Group (0 µg/L BPA): 98% survival; mean thoracic filtering rate of 340 beats/min.",
+              "Treatment Group B (50 µg/L BPA): 64% survival at 48 hours; filtering rate decreased to 190 beats/min; cellular ROS (reactive oxygen species) elevated by 210%.",
+              "Treatment Group C (150 µg/L BPA): 12% survival at 48 hours; total population mortality recorded at 72 hours alongside extensive mitochondrial damage."
+            ],
+            "notes": "Regulatory threshold for acute freshwater aquatic toxicity is defined at 45 µg/L BPA."
+          },
+          "requiredVocab": [
+            "It is crucial to recognize that...",
+            "This phenomenon is underpinned by...",
+            "Consequently, it becomes evident that..."
+          ],
+          "structureRule": "Construct a 3-step explanatory logic: State the core biochemical hypothesis -> synthesize quantitative assay metrics -> deduce the systemic cellular degradation path.",
+          "bannedWords": [
+            "I think",
+            "In my opinion",
+            "because",
+            "bad",
+            "good",
+            "so"
+          ]
+        },
+        {
+          "id": "day53-task2",
+          "subject": "Personal Project",
+          "subCategory": "Ergonomic Product Design",
+          "commandTerm": "Describe",
+          "commandTermDefinition": "Give a detailed account or picture of a situation, event, pattern or process.",
+          "targetWordCount": "120-150 words",
+          "title": "Tactile-Haptic Interface for Visually Impaired Navigation",
+          "prompt": "Describe the functional process by which the proposed wearable tactile interface translates spatial hazard data into physical haptic prompts for visually impaired users.",
+          "stimulus": {
+            "type": "design_brief",
+            "title": "Design Brief: Wearable Haptic Spatial Mapping Unit (HSMU-v4)",
+            "content": "The HSMU-v4 project aims to enhance urban mobility for elderly users with advanced macular degeneration through real-time obstacle identification and non-visual feedback delivery.",
+            "keyPoints": [
+              "Input: Dual Time-of-Flight (ToF) LiDAR sensors mapping obstacles within a 120-degree forward cone (0.5m to 4.0m range).",
+              "Processing: On-board microcontroller mapping distance vectors to variable-frequency vibration pulses (30 Hz to 280 Hz).",
+              "Output: Quad-actuator wristband array providing directional haptic pulses directly corresponding to obstacle proximity and azimuth."
+            ],
+            "notes": "Must adhere to ISO 9241-210 human-centred design standards. Total hardware weight cap: 110 grams."
+          },
+          "requiredVocab": [
+            "Is characterized by...",
+            "Exemplified in the operation of...",
+            "As a direct result of..."
+          ],
+          "structureRule": "Follow a sequential descriptive framework: Detail the sensor data acquisition process -> delineate the micro-processing data conversion -> specify the physical tactile feedback delivered to the user.",
+          "bannedWords": [
+            "and then",
+            "so",
+            "because",
+            "like",
+            "I think",
+            "really"
           ]
         }
       ]
