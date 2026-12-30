@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-29T05:18:19.280335+00:00",
-  "totalDays": 53,
+  "lastUpdated": "2026-12-30T04:10:59.010360+00:00",
+  "totalDays": 54,
   "days": [
     {
       "day": 1,
@@ -4301,6 +4301,80 @@
             "like",
             "I think",
             "really"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 54,
+      "date": "2026-12-30",
+      "tasks": [
+        {
+          "id": "day54-task1",
+          "subject": "Design",
+          "subCategory": "Ergonomic Product Design",
+          "commandTerm": "Outline",
+          "commandTermDefinition": "Give a brief summary of the essential features or general principles.",
+          "targetWordCount": "120-150 words",
+          "title": "Outline of Ergonomic Parameters for Adaptive Utensil Design",
+          "prompt": "Outline the essential design features and functional principles required to mitigate joint strain in adaptive eating utensils based on the provided design brief.",
+          "stimulus": {
+            "type": "design_brief",
+            "title": "Design Brief: Adaptive Kitchen Utensil (Project Assist-Reach)",
+            "content": "Target user group: Adults aged 65+ experiencing severe grip strength reduction (<15 N) and limited metacarpophalangeal joint flexion due to stage-2 rheumatoid arthritis. Conventional cutlery induces localized pressure points exceeding pain thresholds during food ingestion.",
+            "keyPoints": [
+              "Handle diameter must be expanded from standard 12mm to 40mm using textured elastomeric polymer.",
+              "Total utensil mass must not exceed 85 grams to prevent distal muscle fatigue.",
+              "Shaft geometry requires a 30-degree lateral pre-bend to minimize wrist ulnar deviation."
+            ],
+            "notes": "Design solutions must comply strictly with ISO 9241-210 human-centred design standards."
+          },
+          "requiredVocab": [
+            "It is crucial to recognize that...",
+            "This is underpinned by the fact that...",
+            "Consequently, it becomes clear that..."
+          ],
+          "structureRule": "State the primary ergonomic challenge -> detail the structural adaptation with specs -> summarize the overall functional principle resolving user limitations.",
+          "bannedWords": [
+            "I think",
+            "In my opinion",
+            "because",
+            "bad",
+            "good",
+            "so"
+          ]
+        },
+        {
+          "id": "day54-task2",
+          "subject": "Sciences",
+          "subCategory": "Environmental Chemistry & Ecotoxicology",
+          "commandTerm": "To what extent",
+          "commandTermDefinition": "Consider the efficacy or validity of an argument or hypothesis; identify nuances and counter-perspectives.",
+          "targetWordCount": "120-150 words",
+          "title": "Evaluating Bio-accumulation Efficacy in Phytoremediation Protocols",
+          "prompt": "To what extent can *Brassica juncea* be considered an effective hyperaccumulator for remediating cadmium-contaminated agricultural soils based on the trial log?",
+          "stimulus": {
+            "type": "experiment_log",
+            "title": "Field Trial Protocol Log: Heavy Metal Bio-absorption Rates (Trial 4B)",
+            "content": "A 14-week controlled cultivation experiment measured cadmium (Cd) uptake in *Brassica juncea* across varying soil pH levels (5.5 to 7.2) and chelating agent applications to determine phytoremediation viability.",
+            "keyPoints": [
+              "Cadmium shoot concentration reached 450 mg/kg dry weight at pH 5.5 with EDTA addition.",
+              "Biomass yield decreased by 38% at Cd concentrations exceeding 500 mg/kg due to acute cellular necrosis.",
+              "Root-to-shoot translocation factor dropped from 1.4 to 0.6 when soil pH exceeded 6.8."
+            ],
+            "notes": "Standard hyperaccumulator threshold is >100 mg/kg shoot dry weight, but severe phytotoxicity limits total biomass yield at elevated soil acidity."
+          },
+          "requiredVocab": [
+            "While evidence demonstrates that...",
+            "Conversely, one must evaluate...",
+            "Thus, the validity of the hypothesis is contingent upon..."
+          ],
+          "structureRule": "Evaluate primary evidence supporting bio-accumulation capacity -> analyze physiological limiting factors -> formulate a nuanced judgment on overall remediation feasibility.",
+          "bannedWords": [
+            "and then",
+            "so",
+            "because",
+            "like"
           ]
         }
       ]
