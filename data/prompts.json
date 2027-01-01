@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-30T04:10:59.010360+00:00",
-  "totalDays": 54,
+  "lastUpdated": "2027-01-01T04:39:55.176484+00:00",
+  "totalDays": 55,
   "days": [
     {
       "day": 1,
@@ -4370,6 +4370,110 @@
             "Thus, the validity of the hypothesis is contingent upon..."
           ],
           "structureRule": "Evaluate primary evidence supporting bio-accumulation capacity -> analyze physiological limiting factors -> formulate a nuanced judgment on overall remediation feasibility.",
+          "bannedWords": [
+            "and then",
+            "so",
+            "because",
+            "like"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 55,
+      "date": "2027-01-01",
+      "tasks": [
+        {
+          "id": "day55-task1",
+          "subject": "Humanities",
+          "subCategory": "Imperial Economic History",
+          "commandTerm": "Analyze",
+          "commandTermDefinition": "Break down in order to bring out the essential elements or structure. (To identify parts and relationships, interpret patterns, and reach conclusions).",
+          "targetWordCount": "120-150 words",
+          "title": "Archival Excerpt: 19th-Century Colonial Trade Directives",
+          "prompt": "Analyze the socio-economic mechanisms employed by colonial administrations to enforce agrarian restructuring in 19th-century Bengal using the archival excerpt provided.",
+          "stimulus": {
+            "type": "primary_source",
+            "title": "Excerpt from British East India Company Board of Revenue Correspondence (1838)",
+            "content": "The systematic conversion of arable rice paddies into indigo plantation blocks must be enforced across the Bengal presidency. Local agrarian resistance must be managed by adjusting land-tax assessments dynamically to induce debt servitude, thereby ensuring an uninterrupted supply of raw dyestuff for export.",
+            "keyPoints": [
+              "Dynamic land-tax manipulation utilized as structural economic leverage",
+              "Forced cash-crop substitution prioritizing indigo over staple subsistence grains",
+              "Institutionalization of agrarian debt cycles to suppress local autonomy"
+            ],
+            "notes": "Historical records indicate compulsory cash-crop conversion reduced regional grain reserves by 40% between 1830 and 1850."
+          },
+          "requiredVocab": [
+            "It is crucial to recognize that",
+            "This is underpinned by the fact that",
+            "Consequently, it becomes clear that"
+          ],
+          "structureRule": "Construct a 3-part analytical framework: Deconstruct the underlying taxation mechanism -> evaluate its impact on agrarian autonomy -> deduce the systemic economic vulnerability created.",
+          "bannedWords": [
+            "I think",
+            "In my opinion",
+            "because",
+            "bad",
+            "good",
+            "so"
+          ]
+        },
+        {
+          "id": "day55-task2",
+          "subject": "Sciences",
+          "subCategory": "Bio-Environmental Chemistry",
+          "commandTerm": "Justify",
+          "commandTermDefinition": "Give valid reasons or evidence to support an answer or conclusion.",
+          "targetWordCount": "120-150 words",
+          "title": "Experimental Protocol Log: Heavy Metal Bioremediation",
+          "prompt": "Justify the selection of Trial B operating conditions (pH 7.0, 30°C) for industrial bioreactor implementation using the provided experimental log.",
+          "stimulus": {
+            "type": "experiment_log",
+            "title": "Pseudomonas putida KT2440 Bio-sorption Kinetics under Variable Environmental Regimes",
+            "content": "Protocol 4B evaluated heavy metal remediation in synthetic wastewater containing 150 mg/L lead(II) nitrate over a standardized 72-hour incubation period.",
+            "headers": [
+              "Trial",
+              "pH Level",
+              "Temperature (°C)",
+              "Bio-sorption Rate (%)",
+              "Cell Viability (%)"
+            ],
+            "rows": [
+              [
+                "A",
+                "5.5",
+                "22",
+                "61.2",
+                "88.4"
+              ],
+              [
+                "B",
+                "7.0",
+                "30",
+                "94.8",
+                "96.1"
+              ],
+              [
+                "C",
+                "8.5",
+                "38",
+                "42.3",
+                "51.0"
+              ]
+            ],
+            "keyPoints": [
+              "Optimal bio-sorption efficiency (94.8%) is localized at neutral pH and mesophilic temperature",
+              "Extremes in pH and thermal stress significantly suppress cellular viability and uptake rates",
+              "High cell viability in Trial B maintains structural integrity of bacterial cell walls for ion exchange"
+            ],
+            "notes": "Regulatory environmental standards mandate a minimum of 90.0% heavy metal clearance prior to industrial effluent discharge."
+          },
+          "requiredVocab": [
+            "The empirical evidence indicates that",
+            "This directly corroborates the hypothesis that",
+            "It is logically imperative to conclude that"
+          ],
+          "structureRule": "Construct a 3-step justification argument: Formulate explicit claim favoring Trial B -> synthesize comparative quantitative evidence against alternative trials -> validate regulatory compliance.",
           "bannedWords": [
             "and then",
             "so",
