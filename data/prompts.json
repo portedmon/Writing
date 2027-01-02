@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2027-01-01T04:39:55.176484+00:00",
-  "totalDays": 55,
+  "lastUpdated": "2027-01-02T04:04:17.246482+00:00",
+  "totalDays": 56,
   "days": [
     {
       "day": 1,
@@ -4474,6 +4474,80 @@
             "It is logically imperative to conclude that"
           ],
           "structureRule": "Construct a 3-step justification argument: Formulate explicit claim favoring Trial B -> synthesize comparative quantitative evidence against alternative trials -> validate regulatory compliance.",
+          "bannedWords": [
+            "and then",
+            "so",
+            "because",
+            "like"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 56,
+      "date": "2027-01-02",
+      "tasks": [
+        {
+          "id": "day56-task1",
+          "subject": "Sciences",
+          "subCategory": "Environmental Biochemistry",
+          "commandTerm": "Evaluate",
+          "commandTermDefinition": "Make an appraisal by weighing up the strengths and limitations.",
+          "targetWordCount": "120-150 words",
+          "title": "Evaluation of Phytoremediation Viability in Cadmium-Contaminated Soil",
+          "prompt": "Evaluate the viability of using *Brassica juncea* for soil phytoremediation based on the quantitative observations recorded in the experimental log.",
+          "stimulus": {
+            "type": "experiment_log",
+            "title": "Soil Remediation Trial Log: Plot 4B (Cadmium Extraction)",
+            "content": "A 14-day hydro-culture experiment was conducted to assess Cadmium (Cd²⁺) ion uptake by *Brassica juncea*. Measurements were taken for root bio-concentration factors, total biomass accumulation, and leaf chlorosis under heavy metal stress (50 ppm Cd²⁺ concentration).",
+            "keyPoints": [
+              "Bio-concentration factor (BCF) reached 14.2 within 10 days, demonstrating rapid ion uptake.",
+              "Biomass accumulation decreased by 38% after Day 8 due to systemic oxidative stress.",
+              "Secondary leaching of Cd²⁺ into subterranean water systems decreased by 62% relative to untreated control plots."
+            ],
+            "notes": "Regulatory safety threshold for agricultural soil re-entry requires residual Cd²⁺ concentration to remain below 0.5 ppm."
+          },
+          "requiredVocab": [
+            "It is crucial to recognize that...",
+            "This efficiency is counterbalanced by...",
+            "Consequently, the systemic viability hinges upon..."
+          ],
+          "structureRule": "Construct a 3-step appraisal framework: State the quantitative bio-extraction efficacy -> analyze physiological limitations and structural constraints -> formulate a contextual judgment regarding environmental implementation.",
+          "bannedWords": [
+            "I think",
+            "In my opinion",
+            "because",
+            "bad",
+            "good",
+            "so"
+          ]
+        },
+        {
+          "id": "day56-task2",
+          "subject": "Design",
+          "subCategory": "Ergonomic Product Design",
+          "commandTerm": "Explain",
+          "commandTermDefinition": "Give a detailed account including reasons or causes.",
+          "targetWordCount": "120-150 words",
+          "title": "Explanation of Ergonomic Parameters in Adaptive Utensil Architecture",
+          "prompt": "Explain how specific structural and material features of the utensil mitigate physiological constraints outlined in the design brief.",
+          "stimulus": {
+            "type": "design_brief",
+            "title": "Adaptive Utensil Specification Brief: Project Assist-Grip",
+            "content": "Target Persona: Elderly individuals experiencing advanced rheumatoid arthritis, characterized by severe palm grip force deficit (<15 N) and restricted ulnar deviation. The product must facilitate independent dining while minimizing joint torque.",
+            "keyPoints": [
+              "Material Selection: High-friction, food-grade textured Thermoplastic Elastomer (TPE) overmold.",
+              "Handle Geometry: Cylindrical profile with a enlarged 42 mm diameter and a fixed 15-degree radial offset.",
+              "Mass Distribution: Structural core composed of hollow tubular aluminum, maintaining total product mass at 58 grams."
+            ],
+            "notes": "Design must strictly comply with ISO 9241-9 standards for non-powered, hand-held ergonomic instruments."
+          },
+          "requiredVocab": [
+            "This design choice is directly attributable to...",
+            "This configuration serves to attenuate...",
+            "The strategic integration of this material ensures that..."
+          ],
+          "structureRule": "Construct a 3-part causal explanation: Identify specific structural features -> link each feature directly to user ergonomic constraints -> clarify the biomechanical mechanism facilitating functional independence.",
           "bannedWords": [
             "and then",
             "so",
